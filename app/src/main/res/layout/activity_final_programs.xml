@@ -1,0 +1,57 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#0F172A">
+
+    <!-- TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💻 Final Coding Challenge"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"/>
+
+    <!-- SUBTITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Complete all programs to unlock certificate"
+        android:textColor="#94A3B8"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- 🟢 PROGRAM 1 -->
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🟢 Program 1: Even/Odd"/>
+
+    <!-- 🟡 PROGRAM 2 -->
+    <Button
+        android:id="@+id/btn2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🟡 Program 2: Guess Game"
+        android:layout_marginTop="10dp"/>
+
+    <!-- 🔴 PROGRAM 3 -->
+    <Button
+        android:id="@+id/btn3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔴 Program 3: Calculator"
+        android:layout_marginTop="10dp"/>
+
+    <!-- 🎓 CERTIFICATE -->
+    <Button
+        android:id="@+id/btnCertificate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🎓 Get Certificate"
+        android:layout_marginTop="30dp"/>
+
+</LinearLayout>

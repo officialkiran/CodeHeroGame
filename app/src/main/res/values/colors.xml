@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Background -->
+    <color name="primaryDark">#0F172A</color>
+    <color name="royalBlue">#1E3A8A</color>
+
+    <!-- Gold (Buttons) -->
+    <color name="goldStart">#FBBF24</color>
+    <color name="goldEnd">#F59E0B</color>
+
+    <!-- Cyan (Progress / Active) -->
+    <color name="cyanStart">#06B6D4</color>
+    <color name="cyanEnd">#3B82F6</color>
+
+    <!-- Purple (Levels / Rewards) -->
+    <color name="purpleStart">#7C3AED</color>
+    <color name="purpleEnd">#C084FC</color>
+
+    <!-- Text -->
+    <color name="white">#FFFFFF</color>
+    <color name="green">#4CAF50</color>
+    <color name="yellow">#FFC107</color>
+    <color name="red">#F44336</color>
+    <color name="gold">#FFD700</color>
+    <color name="light_gray">#AAAAAA</color>
+    <color name="orange">#FF9800</color>
+    <color name="blue">#2196F3</color>
+
+    <!-- Button Colors -->
+    <color name="continue_btn">#4CAF50</color>
+    <color name="play_btn">#2196F3</color>
+    <color name="back_btn">#F44336</color>
+    <!-- 🎮 Quiz Screen UI Colors (ADD BELOW) -->
+
+    <!-- Card / Surface -->
+    <color name="card_bg">#1E293B</color>
+
+    <!-- Text (fix for your error) -->
+    <color name="text_main">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+
+    <!-- Accent (use your existing theme) -->
+    <!-- 🎮 NEW THEME (BLUE + CYAN) -->
+    <color name="primary">#1E3A8A</color>        <!-- royalBlue -->
+    <color name="primary_light">#3B82F6</color>  <!-- cyanEnd -->
+    <color name="accent">#06B6D4</color>         <!-- cyanStart -->  <!-- same as purpleEnd -->
+           <!-- same as cyanStart -->
+
+    <!-- Feedback -->
+    <color name="correct">#4CAF50</color>          <!-- using your green -->
+    <color name="wrong">#F44336</color>            <!-- using your red -->
+</resources>

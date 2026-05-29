@@ -1,0 +1,98 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primaryDark">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="C++ KINGDOM"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/goldStart"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- LEVEL GRID -->
+        <GridLayout
+            android:columnCount="2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- LEVEL CARD STYLE -->
+
+            <Button
+                android:id="@+id/level1"
+                android:text="LEVEL 1\nVariables"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/purpleStart"
+                android:layout_margin="10dp"
+                android:padding="15dp"/>
+
+            <Button
+                android:id="@+id/level2"
+                android:text="LEVEL 2\nOperators"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/cyanStart"
+                android:layout_margin="10dp"
+                android:padding="15dp"/>
+
+            <Button
+                android:id="@+id/level3"
+                android:text="LEVEL 3\nConditions"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/purpleEnd"
+                android:layout_margin="10dp"
+                android:padding="15dp"/>
+
+            <Button
+                android:id="@+id/level4"
+                android:text="LEVEL 4\nLoops"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/cyanEnd"
+                android:layout_margin="10dp"
+                android:padding="15dp"/>
+
+            <Button
+                android:id="@+id/level5"
+                android:text="LEVEL 5\nArrays"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/purpleStart"
+                android:layout_margin="10dp"
+                android:padding="15dp"/>
+
+            <Button
+                android:id="@+id/level6"
+                android:text="LEVEL 6\nFunctions"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/cyanStart"
+                android:layout_margin="10dp"
+                android:padding="15dp"/>
+
+            <Button
+                android:id="@+id/level7"
+                android:text="LEVEL 7\nPointers"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/purpleEnd"
+                android:layout_margin="10dp"
+                android:padding="15dp"/>
+
+            <Button
+                android:id="@+id/level8"
+                android:text="LEVEL 8\nOOP"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/cyanEnd"
+                android:layout_margin="10dp"
+                android:padding="15dp"/>
+
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,111 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#111827">
+
+    <!-- 🖼 LOGO -->
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/app_logo"
+        android:layout_gravity="center"
+        android:scaleType="fitCenter"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- 🏷 APP NAME -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="C++ Learning Game"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#9CA3AF"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- 🎓 TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎓 Certificate of Completion"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FACC15"
+        android:layout_marginBottom="25dp"/>
+
+    <!-- 📜 CERTIFICATE CARD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1F2937"
+        android:padding="20dp"
+        android:elevation="8dp"
+        android:layout_marginBottom="25dp">
+
+        <!-- 👤 NAME -->
+        <TextView
+            android:id="@+id/userName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤 Player Name"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- 📜 DESCRIPTION -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Has successfully completed all coding challenges"
+            android:textColor="#9CA3AF"
+            android:gravity="center"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- 📘 LEARNING -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📘 Learned: Variables, Input/Output, Operators, Conditionals, Loops, Functions, Arrays &amp; Pointers"
+            android:textColor="#60A5FA"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- 💻 FINAL TASK -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💻 Final Task: Solved 3 coding challenges using logic &amp; pseudo code"
+            android:textColor="#F59E0B"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- 🏆 TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏆 Code Hero Master"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#22C55E"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+    <!-- 📥 DOWNLOAD -->
+    <Button
+        android:id="@+id/downloadBtn"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="📥 Download PDF"
+        android:backgroundTint="#FACC15"
+        android:textColor="#000000"/>
+
+</LinearLayout>
